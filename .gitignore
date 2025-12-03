@@ -1,0 +1,30 @@
+# 依赖与包缓存
+node_modules
+.pnp.*
+.npm
+.pnpm-store
+
+# 构建与临时产物
+dist
+build
+coverage
+.cache
+tmp
+*.tmp
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# 环境配置
+.env
+.env.*
+!.env.example
+
+# 编辑器与系统文件
+.DS_Store
+.idea
+.vscode
+Thumbs.db
